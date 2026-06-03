@@ -1,0 +1,335 @@
+.main{
+    margin:0;
+    padding:0;
+     
+}
+.box-container{
+    background-color: white;
+    height:300vh;
+
+}
+.container{
+    
+    max-width:1200px;
+    margin:auto;
+
+}
+
+.top-navbar{
+    padding:0%;
+    display:flex;
+    justify-content: space-between;
+    align-items: centre;
+    border: 1px solid white;
+}
+
+.right{
+    text-decoration: none;
+    display: flex;
+    gap:10px
+    
+
+}
+.left{
+    display:flex;
+    gap:10px;
+
+}
+.flipkart{
+    background:  #FFE51F;
+    padding:10px 30px;
+    border-radius:10px;
+    border:1px solid white;
+    font-size: medium;
+    font-family: "Inter", sans-serif;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.travel{
+    background-color: rgb(245, 244, 244);
+    padding:10px 30px;
+    border-radius: 10px;
+    border:1px solid white;
+    font-size: medium;
+    font-family: "Inter",sans-serif;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.location{
+    font-size: medium;
+    font-family: "Inter", sans-serif;
+    color:black;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.select{
+    font-size: medium;
+    font-family: "Inter", sans-serif;
+    color:blue;
+    justify-content: space-between;
+    align-items: centre;
+
+}
+
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    background:white;
+}
+
+.search-box{
+    width:70%;
+    height:40px;
+    border:2px solid #2874f0;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    padding:0 15px;
+}
+
+.search-box i{
+    margin-right:10px;
+    color:gray;
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    font-size:16px;
+}
+
+
+.menu{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.login,
+.more,
+.cart{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    cursor:pointer;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.types{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    background:white;
+    padding:10px 20px;
+    box-shadow:0 1px 5px rgba(0,0,0,0.1);
+}
+
+.item{
+    text-align:center;
+    cursor:pointer;
+}
+
+.item img{
+    width:40px;
+    height:40px;
+}
+
+.item p{
+    margin-top:5px;
+    font-size:14px;
+    font-family:Arial, sans-serif;
+}
+
+.active{
+    border-bottom:3px solid #2874f0;
+    padding-bottom:8px;
+}
+
+
+
+/* Top banners */
+.banner-container{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.banner{
+    flex:1;
+    height:200px;
+    border-radius:15px;
+    overflow:hidden;
+    background:white;
+}
+
+.banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.side-banner{
+    width:400px;
+    height:200px;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.side-banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.wishlist{
+    background:red;
+    padding:5px;
+    border-radius:20px;
+    gap:10px;
+}
+
+.wishlist h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.product-container{
+    display:flex;
+    gap:20px;
+}
+
+.product-card{
+    width:350px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    padding-bottom:15px;
+    transition:0.3s;
+}
+
+
+
+.product-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    font-size:20px;
+    margin:10px;
+}
+
+.price{
+    margin:0 10px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.price span{
+    color:gray;
+    text-decoration:line-through;
+    font-size:16px;
+    margin-left:8px;
+}
+
+.discount{
+    color:green;
+    font-weight:bold;
+    margin:8px 10px;
+}
+.grab{
+    background:yellow;
+    padding:10px;
+    border-radius:20px;
+    gap:10px;
+    margin-top: 30px;
+}
+
+.grab h2{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.grab-container{
+    display:flex;
+    gap:10px;
+}
+
+.grab-card{
+    width:350px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    padding-bottom:15px;
+    
+}
+.grab-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.grab-card h3{
+    font-size:20px;
+    margin:10px;
+}
+.grab-card{
+    position: relative;
+    background-color: white;
+    width:300px;
+    padding:10px;
+    border-radius: 15px;
+}
+
+.mvi-logo{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color:green;
+    color: white;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.product-card{
+    position: relative;
+    background-color: white;
+    width:300px;
+    padding:10px;
+    border-radius: 15px;
+}
+
+.ad{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color:bisque;
+    color: white;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+

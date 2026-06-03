@@ -1,0 +1,93 @@
+body{
+    margin: 0;
+    background-color: rgb(183, 201, 183);
+    font-family:Arial,sans-serif;
+
+}
+.box-container{
+    background-color: aquamarine;
+    width:90%;
+    border:5px solid white;
+    padding:5px 10px;
+    justify-content: center;
+    align-items: center;
+    margin:30px auto; 
+
+}
+.rectangle{
+    width:90%;
+    margin:20px auto;
+    background-color: brown;
+    border:3px dashed white;
+    border-radius: 10px;
+    display:flex;
+    justify-content: space-between;
+   
+    align-items: center;
+
+    padding: 15px 20px;
+}
+
+
+
+.logo,
+
+.menu button,
+.logout button{
+    border: 2px dashed white;
+    border-radius: 10px;
+}
+
+.logo{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+.menu{
+    display: flex;
+    gap: 15px;
+}
+
+.menu button,
+.logout button{
+    background-color:transparent ;
+    color: white;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Main Container */
+
+.container{
+    width: 80%;
+    margin: 60px auto;
+    padding: 50px;
+
+    border: 2px dashed rgba(255,255,255,0.3);
+    background-color: rgb(195, 112, 112);
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Boxes */
+
+.box{
+    width: 350px;
+    height: 220px;
+
+    background-color: dodgerblue;
+    color: white;
+
+    border: 4px solid white;
+    border-radius: 15px;
+
+    font-size: 40px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

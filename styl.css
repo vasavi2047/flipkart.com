@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+/* First Page */
+
+.main{
+    height: 100vh;
+    background-color: beige;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Second Page */
+
+body > div:last-child{
+    height: 100vh;
+    background-color: pink;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+    font-weight: bold;
+}
+.chat{
+    width: 60px;
+    height: 60px;
+
+    background-color: rgb(115, 115, 163);
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    font-size: 30px;
+}
